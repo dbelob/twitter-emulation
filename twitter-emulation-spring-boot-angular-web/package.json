@@ -51,6 +51,6 @@
     "mockttp": "^4.7.0",
     "puppeteer": "^26.1.0",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   }
 }
